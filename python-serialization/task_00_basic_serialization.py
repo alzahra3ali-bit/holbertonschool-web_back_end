@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Basic JSON serialization and deserialization module."""
+"""Module for basic JSON serialization and deserialization."""
 
 import json
 
 
 def serialize_and_save_to_file(data, filename):
-    """Serialize a Python dictionary to a JSON file."""
+    """Serialize a Python dictionary and save it to a JSON file."""
     with open(filename, "w", encoding="utf-8") as f:
         json.dump(data, f)
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Serialize and deserialize dictionaries using XML."""
+"""Module for serializing and deserializing dictionaries with XML."""
 
 import xml.etree.ElementTree as ET
 

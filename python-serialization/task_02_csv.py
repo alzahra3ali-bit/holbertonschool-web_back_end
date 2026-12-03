@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Convert CSV data to JSON format."""
+"""Module for converting CSV data into a JSON file."""
 
 import csv
 import json
 
 
 def convert_csv_to_json(csv_filename):
-    """Read CSV rows as dicts and write JSON to data.json."""
+    """Convert a CSV file to data.json and return True on success."""
     try:
         with open(csv_filename, "r", encoding="utf-8", newline="") as csv_f:
             rows = list(csv.DictReader(csv_f))

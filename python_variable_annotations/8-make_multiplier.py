@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""Multiplier function."""
+"""Module for creating a float multiplier function."""
 
 from typing import Callable
 
 
 def make_multiplier(multiplier: float) -> Callable[[float], float]:
-    return lambda x: x * multiplier
+    """Return a function that multiplies a float by multiplier."""
+    def multiply(value: float) -> float:
+        return value * multiplier
+    return multiply

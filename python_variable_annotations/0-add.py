@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Add two floats."""
+"""Module for adding two floats with type annotations."""
 
 
 def add(a: float, b: float) -> float:
+    """Return the sum of two floats."""
     return a + b

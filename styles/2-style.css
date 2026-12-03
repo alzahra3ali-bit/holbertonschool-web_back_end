@@ -1,0 +1,21 @@
+/* Task 2: Do you know your color values? */
+
+html {
+    scroll-behavior: smooth;
+}
+body {
+    color: #161616;
+}
+
+a {
+    color: #161616;
+}
+
+.visually-hidden {
+    display: none;
+}
+
+.card-category,
+.section-tagline {
+    color: #D73953;
+}

@@ -1,23 +1,19 @@
-﻿# Python Serialization
+# CSS Advanced
 
-This project covers Python serialization and deserialization using JSON, Pickle, CSV, and XML.
+This project is part of the Holberton School Web Front-End curriculum.
 
-## Tasks
+## Concepts
+- CSS fundamentals
+- CSS advanced
+- CSS variables
+- Typography
+- CSS normalization
+- Box sizing
+- Layout and grid systems
+- Floats and clearfix
+- Dark theme
 
-### 0. Basic Serialization
-Serialize and deserialize Python dictionaries using JSON.
+## Files
+The `styles` directory contains stylesheets for Tasks 1 through 22.
 
-### 1. Pickling Custom Classes
-Serialize and deserialize custom Python objects using Pickle.
-
-### 2. Converting CSV Data to JSON
-Convert CSV files into JSON format using Python csv and json modules.
-
-### 3. Serializing and Deserializing with XML
-Serialize and deserialize Python dictionaries using XML.
-
-## Requirements
-- Python 3
-- Python standard library
-
-## Author
+The `images` directory contains the project images.

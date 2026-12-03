@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
-"""Module for converting a float to a string."""
+"""Float to string."""
 
 
 def to_str(n: float) -> str:
-    """Return the string representation of float n."""
     return str(n)

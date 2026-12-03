@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Module defining type-annotated variables."""
+"""Annotated variables."""
 
 a: int = 1
 pi: float = 3.14

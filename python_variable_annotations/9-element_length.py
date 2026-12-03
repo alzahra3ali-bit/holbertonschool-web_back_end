@@ -1,11 +1,8 @@
 #!/usr/bin/env python3
-"""Module for computing lengths of elements in an iterable sequence."""
+"""Element lengths."""
 
 from typing import Iterable, List, Sequence, Tuple
 
 
-def element_length(
-    lst: Iterable[Sequence]
-) -> List[Tuple[Sequence, int]]:
-    """Return a list of tuples containing each sequence and its length."""
+def element_length(lst: Iterable[Sequence]) -> List[Tuple[Sequence, int]]:
     return [(i, len(i)) for i in lst]

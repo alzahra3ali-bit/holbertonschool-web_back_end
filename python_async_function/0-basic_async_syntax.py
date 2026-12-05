@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Async coroutine for waiting a random delay."""
-
+"""Asynchronous generator module."""
 import asyncio
 import random
+from typing import AsyncGenerator
 
 
-async def wait_random(max_delay: int = 10) -> float:
-    """Wait a random float delay up to max_delay seconds and return it."""
-    delay = random.uniform(0, max_delay)
-    await asyncio.sleep(delay)
-    return delay
+async def async_generator() -> AsyncGenerator[float, None]:
+    """Asynchronously wait 1 second 10 times and yield a random float in [0, 10)."""
+    for _ in range(10):
+        await asyncio.sleep(1)
+        yield random.uniform(0, 10)
